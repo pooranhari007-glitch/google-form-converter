@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Feedback Survey</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%234285f4'>F</text></svg>">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <div class="brand">
+          <div class="brand-icon">📋</div>
+          <h2>Client Feedback Survey</h2>
+          <p>Scan QR code or fill out the form below</p>
+        </div>
+
+        <div class="qr-card">
+          <h3>Scan to open form</h3>
+          <img id="qr-code" src="" alt="QR Code for survey form" width="200" height="200">
+          <p class="qr-note">Works on any phone camera</p>
+        </div>
+
+        <div class="info-card">
+          <h4>✅ Included in delivery</h4>
+          <ul>
+            <li>HTML → Google Form conversion</li>
+            <li>Email notifications on new responses</li>
+            <li>Print-ready QR code</li>
+            <li>Mobile-friendly layout</li>
+          </ul>
+        </div>
+
+        <a href="#form" class="sidebar-btn">Fill form →</a>
+      </div>
+    </aside>
+
+    <main class="main" id="form">
+      <header class="form-header">
+        <h1>Client Feedback Survey</h1>
+        <p>Please complete all required fields. Your responses help us improve our service.</p>
+        <span class="required-note">* Required</span>
+      </header>
+
+      <form id="survey-form" class="survey-form">
+        <div class="field">
+          <label>Full Name <span class="req">*</span></label>
+          <input type="text" name="full_name" required placeholder="Enter your full name">
+        </div>
+
+        <div class="field">
+          <label>Email Address <span class="req">*</span></label>
+          <input type="email" name="email" required placeholder="you@example.com">
+        </div>
+
+        <div class="field">
+          <label>Phone Number <span class="optional">(optional)</span></label>
+          <input type="tel" name="phone" placeholder="+1 555 000 0000">
+        </div>
+
+        <div class="field">
+          <label>How did you hear about us? <span class="req">*</span></label>
+          <div class="options">
+            <label class="option"><input type="radio" name="referral_source" value="Google Search" required> Google Search</label>
+            <label class="option"><input type="radio" name="referral_source" value="Social Media"> Social Media</label>
+            <label class="option"><input type="radio" name="referral_source" value="Friend or Family"> Friend or Family</label>
+            <label class="option"><input type="radio" name="referral_source" value="Advertisement"> Advertisement</label>
+            <label class="option"><input type="radio" name="referral_source" value="Other"> Other</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Which services are you interested in? <span class="req">*</span></label>
+          <p class="hint">Select all that apply</p>
+          <div class="options">
+            <label class="option"><input type="checkbox" name="services" value="Consultation"> Consultation</label>
+            <label class="option"><input type="checkbox" name="services" value="Design"> Design</label>
+            <label class="option"><input type="checkbox" name="services" value="Development"> Development</label>
+            <label class="option"><input type="checkbox" name="services" value="Ongoing Support"> Ongoing Support</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Preferred contact method <span class="req">*</span></label>
+          <select name="contact_method" required>
+            <option value="">Select one</option>
+            <option value="Email">Email</option>
+            <option value="Phone">Phone</option>
+            <option value="WhatsApp">WhatsApp</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>How would you rate your overall experience? <span class="req">*</span></label>
+          <p class="hint">1 = Poor · 5 = Excellent</p>
+          <div class="scale">
+            <label><input type="radio" name="rating" value="1" required><span>1</span></label>
+            <label><input type="radio" name="rating" value="2"><span>2</span></label>
+            <label><input type="radio" name="rating" value="3"><span>3</span></label>
+            <label><input type="radio" name="rating" value="4"><span>4</span></label>
+            <label><input type="radio" name="rating" value="5"><span>5</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Additional comments or questions</label>
+          <textarea name="comments" rows="4" placeholder="Share any feedback here..."></textarea>
+        </div>
+
+        <div class="field">
+          <label>Preferred appointment date <span class="optional">(optional)</span></label>
+          <input type="date" name="appointment_date">
+        </div>
+
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+
+      <div id="success" class="success hidden">
+        <div class="success-icon">✓</div>
+        <h2>Response recorded</h2>
+        <p>Thank you! In production, this submits to Google Forms with email notifications sent to the admin.</p>
+        <button type="button" class="submit-btn" onclick="location.reload()">Submit another response</button>
+      </div>
+
+      <footer class="form-footer">
+        <p>Demo preview · Final delivery: Google Form + email alerts + QR code</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Client Feedback Survey</title>
+</head>
+<body>
+  <h1>Client Feedback Survey</h1>
+  <p>Please complete all required fields. Your responses help us improve our service.</p>
+
+  <form id="survey">
+    <!-- Short answer -->
+    <div class="question" data-type="text" data-required="true">
+      <label>Full Name</label>
+      <input type="text" name="full_name" placeholder="Enter your full name">
+    </div>
+
+    <!-- Short answer -->
+    <div class="question" data-type="email" data-required="true">
+      <label>Email Address</label>
+      <input type="email" name="email" placeholder="you@example.com">
+    </div>
+
+    <!-- Short answer -->
+    <div class="question" data-type="text" data-required="false">
+      <label>Phone Number (optional)</label>
+      <input type="tel" name="phone" placeholder="+1 555 000 0000">
+    </div>
+
+    <!-- Multiple choice -->
+    <div class="question" data-type="radio" data-required="true">
+      <label>How did you hear about us?</label>
+      <input type="radio" name="referral_source" value="Google Search"> Google Search
+      <input type="radio" name="referral_source" value="Social Media"> Social Media
+      <input type="radio" name="referral_source" value="Friend or Family"> Friend or Family
+      <input type="radio" name="referral_source" value="Advertisement"> Advertisement
+      <input type="radio" name="referral_source" value="Other"> Other
+    </div>
+
+    <!-- Checkbox -->
+    <div class="question" data-type="checkbox" data-required="true">
+      <label>Which services are you interested in? (Select all that apply)</label>
+      <input type="checkbox" name="services" value="Consultation"> Consultation
+      <input type="checkbox" name="services" value="Design"> Design
+      <input type="checkbox" name="services" value="Development"> Development
+      <input type="checkbox" name="services" value="Support"> Ongoing Support
+    </div>
+
+    <!-- Dropdown -->
+    <div class="question" data-type="select" data-required="true">
+      <label>Preferred contact method</label>
+      <select name="contact_method">
+        <option value="">Select one</option>
+        <option value="Email">Email</option>
+        <option value="Phone">Phone</option>
+        <option value="WhatsApp">WhatsApp</option>
+      </select>
+    </div>
+
+    <!-- Linear scale -->
+    <div class="question" data-type="scale" data-required="true" data-min="1" data-max="5">
+      <label>How would you rate your overall experience? (1 = Poor, 5 = Excellent)</label>
+    </div>
+
+    <!-- Paragraph -->
+    <div class="question" data-type="textarea" data-required="false">
+      <label>Additional comments or questions</label>
+      <textarea name="comments" rows="4" placeholder="Share any feedback here..."></textarea>
+    </div>
+
+    <!-- Date -->
+    <div class="question" data-type="date" data-required="false">
+      <label>Preferred appointment date (optional)</label>
+      <input type="date" name="appointment_date">
+    </div>
+  </form>
+</body>
+</html>
